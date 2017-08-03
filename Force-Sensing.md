@@ -1,4 +1,4 @@
-This page provides the introduction and the instruction for the force sensing pipeline.
+This page provides the instruction for the force sensing pipeline.
 
 # ROS Package
 
